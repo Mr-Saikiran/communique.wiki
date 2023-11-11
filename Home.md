@@ -9,7 +9,7 @@ Welcome to the communique wiki!
 
 ## FAQ
 
-1. What problem is this solution solving at EPAM?
+1. What problem is this solution solving at Company?
 Ans – This solution currently does not exist in the form of a holistic announcement management framework. 
 Scenario: If company associate misses out on Company emails due to working from client assets/network, this solution is going 
 to be handy. It will be integrated with frequently used app over mobile, even if the Employee is not logged in Employer's network. 
